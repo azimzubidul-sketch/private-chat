@@ -1,0 +1,20 @@
+name: Build APK
+# Ei workflow tokhon kaj korbe jokhon GitHub repo-r root hobe
+# puro private-chat/ folder-ta.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - name: Build debug APK
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: private-chat-apk
+          path: android/app/build/outputs/apk/debug/*.apk

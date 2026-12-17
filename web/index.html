@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Private Chat</title>
+<meta name="theme-color" content="#075e54">
+<!-- iPhone: Safari -> Share -> Add to Home Screen dile app-er moto icon hobe -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Private Chat">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif; background: #ece5dd; color: #111; }
+  .screen { display: none; height: 100dvh; flex-direction: column; }
+  .screen.active { display: flex; }
+
+  /* ---------- PIN / login screens ---------- */
+  .center-screen { align-items: center; justify-content: center; padding: 24px; background: #075e54; color: #fff; }
+  .card { background: #fff; color: #111; border-radius: 16px; padding: 28px 24px; width: 100%; max-width: 360px; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
+  .card h1 { font-size: 22px; text-align: center; margin-bottom: 6px; }
+  .card p.sub { text-align: center; color: #555; font-size: 14px; margin-bottom: 18px; }
+  .card label { display: block; font-size: 13px; color: #555; margin: 12px 0 4px; }
+  .card input { width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 10px; outline: none; }
+  .card input:focus { border-color: #075e54; }
+  .pin-input { text-align: center; font-size: 28px !important; letter-spacing: 10px; }
+  .btn { width: 100%; margin-top: 18px; padding: 13px; font-size: 16px; font-weight: 600; color: #fff; background: #128c7e; border: none; border-radius: 10px; cursor: pointer; }
+  .btn:active { background: #075e54; }
+  .err { color: #c62828; font-size: 14px; text-align: center; min-height: 20px; margin-top: 10px; }
+  .warn { background: #fff3cd; color: #664d03; border-radius: 10px; padding: 10px 12px; font-size: 13px; margin-bottom: 14px; display: none; }
+
+  /* blue online dot on the lock screen */
+  .presence-line { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 16px; font-size: 15px; color: #333; min-height: 22px; }
+  .dot { width: 14px; height: 14px; border-radius: 50%; background: #bdbdbd; flex: none; }
+  .dot.online { background: #2196f3; box-shadow: 0 0 0 4px rgba(33,150,243,.25); }
+  .shake { animation: shake .35s; }
+  @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-8px)} 75%{transform:translateX(8px)} }
+
+  /* ---------- chat screen ---------- */
+  #chatScreen { background: #ece5dd; }
+  .chat-header { background: #075e54; color: #fff; padding: calc(10px + env(safe-area-inset-top)) 14px 10px; display: flex; align-items: center; gap: 10px; }
+  .avatar { width: 40px; height: 40px; border-radius: 50%; background: #128c7e; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700; position: relative; flex: none; }
+  .avatar .dot { position: absolute; right: -1px; bottom: -1px; width: 13px; height: 13px; border: 2px solid #075e54; }
+  .head-text { flex: 1; min-width: 0; }
+  .head-name { font-size: 17px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .head-status { font-size: 13px; opacity: .85; }
+  .head-btn { background: none; border: none; color: #fff; font-size: 20px; padding: 6px 8px; cursor: pointer; }
+  #messages { flex: 1; overflow-y: auto; padding: 14px 10px; display: flex; flex-direction: column; gap: 4px; }
+  .day-label { align-self: center; background: #fdf3c6; color: #555; font-size: 12px; padding: 4px 12px; border-radius: 8px; margin: 8px 0; box-shadow: 0 1px 1px rgba(0,0,0,.12); }
+  .bubble { max-width: 78%; padding: 7px 10px 5px; border-radius: 10px; font-size: 15.5px; line-height: 1.35; white-space: pre-wrap; word-break: break-word; box-shadow: 0 1px 1px rgba(0,0,0,.13); }
+  .bubble.me { align-self: flex-end; background: #dcf8c6; border-top-right-radius: 2px; }
+  .bubble.them { align-self: flex-start; background: #fff; border-top-left-radius: 2px; }
+  .meta { display: block; text-align: right; font-size: 11px; color: #777; margin-top: 2px; }
+  .ticks { color: #999; font-size: 12px; }
+  .ticks.seen { color: #2196f3; }
+  .empty-note { text-align: center; color: #666; font-size: 14px; margin-top: 40px; }
+  .composer { display: flex; gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: #f0f0f0; align-items: flex-end; }
+  #msgInput { flex: 1; border: none; border-radius: 22px; padding: 11px 16px; font-size: 16px; font-family: inherit; resize: none; max-height: 110px; outline: none; }
+  #sendBtn { width: 46px; height: 46px; border-radius: 50%; border: none; background: #128c7e; color: #fff; font-size: 20px; cursor: pointer; flex: none; }
+  #sendBtn:active { background: #075e54; }
+</style>
+</head>
+<body>
+
+<!-- ======== 1) First open: PIN set ======== -->
+<section id="pinSetScreen" class="screen center-screen">
+  <div class="card">
+    <h1>🔒 Private Chat</h1>
+    <p class="sub">Prothombar ekta PIN set koro.<br>Erpor protibar app khulle ei PIN lagbe.</p>
+    <div class="warn" id="configWarn1">⚠️ Setup baki: code-er CONFIG block-e Supabase URL ar anon key bosano hoy ni.</div>
+    <label>Notun PIN (4–8 digit)</label>
+    <input id="pinSet1" class="pin-input" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8">
+    <label>PIN abar dao</label>
+    <input id="pinSet2" class="pin-input" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8">
+    <button class="btn" id="pinSetBtn">PIN Set Koro</button>
+    <div class="err" id="pinSetErr"></div>
+  </div>
+</section>
+
+<!-- ======== 2) PIN lock (blue dot ekhane) ======== -->
+<section id="pinLockScreen" class="screen center-screen">
+  <div class="card" id="lockCard">
+    <h1>🔒 Private Chat</h1>
+    <p class="sub">Chat dekhte PIN dao</p>
+    <div class="presence-line">
+      <span class="dot" id="lockDot"></span>
+      <span id="lockPresenceText">Online status check hocche…</span>
+    </div>
+    <input id="pinLockInput" class="pin-input" type="password" inputmode="numeric" autocomplete="current-password" maxlength="8" placeholder="••••">
+    <button class="btn" id="pinLockBtn">Unlock</button>
+    <div class="err" id="pinLockErr"></div>
+  </div>
+</section>
+
+<!-- ======== 3) One-time Supabase login ======== -->
+<section id="loginScreen" class="screen center-screen">
+  <div class="card">
+    <h1>Login</h1>
+    <p class="sub">Shudhu prothombar lagbe. Erpor PIN dilei chat khulbe.</p>
+    <div class="warn" id="configWarn2">⚠️ Setup baki: code-er CONFIG block-e Supabase URL ar anon key bosano hoy ni.</div>
+    <label>Tomar naam (oporjon dekhbe)</label>
+    <input id="loginName" type="text" autocomplete="name" placeholder="Jemon: Wife">
+    <label>Email</label>
+    <input id="loginEmail" type="email" autocomplete="username" autocapitalize="none">
+    <label>Password</label>
+    <input id="loginPassword" type="password" autocomplete="current-password">
+    <button class="btn" id="loginBtn">Login Koro</button>
+    <div class="err" id="loginErr"></div>
+  </div>
+</section>
+
+<!-- ======== 4) Chat ======== -->
+<section id="chatScreen" class="screen">
+  <header class="chat-header">
+    <div class="avatar"><span id="avatarLetter">?</span><span class="dot" id="headDot"></span></div>
+    <div class="head-text">
+      <div class="head-name" id="headName">Partner</div>
+      <div class="head-status" id="headStatus">…</div>
+    </div>
+    <button class="head-btn" id="lockNowBtn" title="Lock koro">🔒</button>
+    <button class="head-btn" id="logoutBtn" title="Logout">⏻</button>
+  </header>
+  <div id="messages"></div>
+  <div class="composer">
+    <textarea id="msgInput" rows="1" placeholder="Message lekho…"></textarea>
+    <button id="sendBtn" title="Pathao">➤</button>
+  </div>
+</section>
+
+<script>
+"use strict";
+/* ================================================================
+   CONFIG — ekhane Supabase-er tothyo bosbe (setup-er por).
+   Project URL ar anon public key bosao. service_role key KOKHONO na!
+   ================================================================ */
+const CONFIG = {
+  SUPABASE_URL: "https://vddwnsmrphqozblqpqng.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_MDWr-UyMyg5W5IDr4lv17w_-_vGbslU"
+};
+const CONFIG_READY = !CONFIG.SUPABASE_URL.includes("YOUR-PROJECT") && !CONFIG.SUPABASE_ANON_KEY.includes("YOUR-");
+
+const ONLINE_WINDOW_MS = 25000;   // last_seen 25 second-er moddhe hole online (nil dot)
+const POLL_MS = 2000;             // chat refresh
+const HEARTBEAT_MS = 10000;       // nijer online status pathano
+const RELOCK_AFTER_MS = 60000;    // app 1 minute background-e thakle abar PIN chaibe
+
+const $ = id => document.getElementById(id);
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} }
+};
+
+/* ---------------- PIN (salted hash, PIN nije save hoy na) ---------------- */
+async function hashPin(salt, pin) {
+  const text = salt + ":" + pin;
+  if (window.crypto && crypto.subtle) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+  // Fallback (https chara khulle): durbol hash, shudhu lock-screen-er jonno
+  let h1 = 5381, h2 = 52711;
+  for (let i = 0; i < 5000; i++) for (const c of text) { h1 = ((h1 << 5) + h1 + c.charCodeAt(0)) >>> 0; h2 = ((h2 << 5) - h2 + c.charCodeAt(0)) >>> 0; }
+  return "fb" + h1.toString(16) + h2.toString(16);
+}
+function pinIsSet() { return !!store.get("pc_pin_hash"); }
+async function setPin(pin) {
+  const salt = [...crypto.getRandomValues(new Uint8Array(16))].map(b => b.toString(16).padStart(2, "0")).join("");
+  store.set("pc_pin_salt", salt);
+  store.set("pc_pin_hash", await hashPin(salt, pin));
+}
+async function checkPin(pin) {
+  return (await hashPin(store.get("pc_pin_salt") || "", pin)) === store.get("pc_pin_hash");
+}
+const validPin = p => /^[0-9]{4,8}$/.test(p);
+
+/* ---------------- Supabase session ---------------- */
+let session = null;
+try { session = JSON.parse(store.get("pc_session") || "null"); } catch (e) { session = null; }
+function saveSession(s) { session = s; if (s) store.set("pc_session", JSON.stringify(s)); else store.del("pc_session"); }
+
+async function authRequest(grantType, body) {
+  const res = await fetch(CONFIG.SUPABASE_URL + "/auth/v1/token?grant_type=" + grantType, {
+    method: "POST",
+    headers: { "apikey": CONFIG.SUPABASE_ANON_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify(body)
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error_description || data.msg || ("Login fail (" + res.status + ")"));
+  return {
+    access_token: data.access_token,
+    refresh_token: data.refresh_token,
+    uid: data.user && data.user.id,
+    email: data.user && data.user.email,
+    expires_at: Date.now() + (data.expires_in || 3600) * 1000
+  };
+}
+async function ensureSession() {
+  if (!session) return false;
+  if (session.expires_at > Date.now() + 60000) return true;
+  try { saveSession(await authRequest("refresh_token", { refresh_token: session.refresh_token })); return true; }
+  catch (e) { saveSession(null); return false; }
+}
+async function api(path, options = {}) {
+  if (!(await ensureSession())) throw new Error("SESSION_EXPIRED");
+  const res = await fetch(CONFIG.SUPABASE_URL + "/rest/v1/" + path, {
+    ...options,
+    headers: {
+      "apikey": CONFIG.SUPABASE_ANON_KEY,
+      "Authorization": "Bearer " + session.access_token,
+      "Content-Type": "application/json",
+      ...(options.headers || {})
+    }
+  });
+  if (res.status === 401) { saveSession(null); throw new Error("SESSION_EXPIRED"); }
+  if (!res.ok) throw new Error("Server error " + res.status + ": " + (await res.text()).slice(0, 200));
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
+}
+
+/* ---------------- Presence (nil dot) ---------------- */
+let myName = store.get("pc_name") || "";
+let iAmTyping = false;
+async function heartbeat() {
+  if (!session || document.visibilityState !== "visible") return;
+  try {
+    await api("presence?on_conflict=user_id", {
+      method: "POST",
+      headers: { "Prefer": "resolution=merge-duplicates" },
+      body: JSON.stringify({
+        user_id: session.uid,
+        display_name: myName || "Partner",
+        last_seen_at: new Date().toISOString(),
+        is_typing: iAmTyping
+      })
+    });
+  } catch (e) { /* porer heartbeat-e abar try hobe */ }
+}
+async function fetchOtherPresence() {
+  const rows = await api("presence?select=user_id,display_name,last_seen_at,is_typing");
+  return (rows || []).find(r => r.user_id !== session.uid) || null;
+}
+function presenceState(other) {
+  if (!other) return { online: false, label: "Offline" };
+  const age = Date.now() - new Date(other.last_seen_at).getTime();
+  if (age < ONLINE_WINDOW_MS) return { online: true, label: other.is_typing ? "typing…" : "Online" };
+  const t = new Date(other.last_seen_at);
+  return { online: false, label: "Offline • last seen " + t.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) };
+}
+
+/* ---------------- Screen flow ---------------- */
+let currentScreen = "";
+let timers = [];
+function stopTimers() { timers.forEach(clearInterval); timers = []; }
+function show(id) {
+  stopTimers();
+  currentScreen = id;
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("active", s.id === id));
+  if (id === "pinLockScreen") {
+    $("pinLockInput").value = ""; $("pinLockErr").textContent = "";
+    updateLockPresence();
+    timers.push(setInterval(updateLockPresence, 3000)); // lock screen-e nil dot live update
+    setTimeout(() => $("pinLockInput").focus(), 300);
+  }
+  if (id === "chatScreen") {
+    heartbeat();
+    refreshChat(true);
+    timers.push(setInterval(() => refreshChat(false), POLL_MS));
+    timers.push(setInterval(heartbeat, HEARTBEAT_MS));
+  }
+}
+async function updateLockPresence() {
+  const dot = $("lockDot"), text = $("lockPresenceText");
+  if (!CONFIG_READY || !session) {
+    dot.className = "dot";
+    text.textContent = session ? "Setup baki ache" : "Login korar por online status ekhane dekhabe";
+    return;
+  }
+  try {
+    const other = await fetchOtherPresence();
+    const st = presenceState(other);
+    dot.className = "dot" + (st.online ? " online" : "");
+    text.textContent = (other ? other.display_name : "Partner") + " — " + (st.online ? "Online ache" : "Offline");
+  } catch (e) {
+    dot.className = "dot";
+    text.textContent = "Online status jana jacche na";
+  }
+}
+async function afterUnlock() {
+  if (!CONFIG_READY) { show("loginScreen"); return; }
+  if (await ensureSession()) show("chatScreen");
+  else show("loginScreen");
+}
+function lockNow() { iAmTyping = false; show("pinLockScreen"); }
+
+/* PIN set */
+$("pinSetBtn").addEventListener("click", async () => {
+  const p1 = $("pinSet1").value.trim(), p2 = $("pinSet2").value.trim();
+  if (!validPin(p1)) { $("pinSetErr").textContent = "PIN 4–8 digit-er number hote hobe."; return; }
+  if (p1 !== p2) { $("pinSetErr").textContent = "Duita PIN mile ni, abar dao."; return; }
+  await setPin(p1);
+  $("pinSet1").value = $("pinSet2").value = "";
+  afterUnlock();
+});
+
+/* PIN unlock */
+let wrongCount = 0;
+async function tryUnlock() {
+  const pin = $("pinLockInput").value.trim();
+  if (await checkPin(pin)) { wrongCount = 0; afterUnlock(); return; }
+  wrongCount++;
+  $("pinLockErr").textContent = "PIN vul hoyeche. Abar try koro.";
+  $("pinLockInput").value = "";
+  const card = $("lockCard");
+  card.classList.remove("shake"); void card.offsetWidth; card.classList.add("shake");
+  if (wrongCount >= 5) { // brute-force slow kora
+    $("pinLockBtn").disabled = true;
+    $("pinLockErr").textContent = "Onekbar vul PIN. 30 second opekkha koro.";
+    setTimeout(() => { $("pinLockBtn").disabled = false; wrongCount = 0; $("pinLockErr").textContent = ""; }, 30000);
+  }
+}
+$("pinLockBtn").addEventListener("click", tryUnlock);
+$("pinLockInput").addEventListener("keydown", e => { if (e.key === "Enter") tryUnlock(); });
+
+/* Login (one-time) */
+$("loginBtn").addEventListener("click", async () => {
+  const name = $("loginName").value.trim();
+  const email = $("loginEmail").value.trim();
+  const password = $("loginPassword").value;
+  if (!CONFIG_READY) { $("loginErr").textContent = "Age setup shesh hote hobe (Supabase URL/key bosbe)."; return; }
+  if (!name || !email || !password) { $("loginErr").textContent = "Naam, email, password — shob dao."; return; }
+  $("loginBtn").disabled = true; $("loginErr").textContent = "Login hocche…";
+  try {
+    saveSession(await authRequest("password", { email, password }));
+    myName = name; store.set("pc_name", name);
+    $("loginPassword").value = "";
+    show("chatScreen");
+  } catch (e) {
+    $("loginErr").textContent = "Login hoy ni: " + e.message;
+  } finally { $("loginBtn").disabled = false; }
+});
+$("loginName").value = myName;
+
+/* ---------------- Chat ---------------- */
+let lastRenderKey = "";
+const esc = s => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const timeLabel = d => d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+const dayLabel = d => {
+  const today = new Date(), yday = new Date(Date.now() - 864e5);
+  if (d.toDateString() === today.toDateString()) return "Aaj";
+  if (d.toDateString() === yday.toDateString()) return "Gotokal";
+  return d.toLocaleDateString([], { day: "numeric", month: "short", year: "numeric" });
+};
+
+async function refreshChat(first) {
+  if (currentScreen !== "chatScreen") return;
+  try {
+    const [messages, other] = await Promise.all([
+      api("messages?select=id,sender_id,body,created_at,seen_at&order=created_at.asc&limit=300"),
+      fetchOtherPresence()
+    ]);
+    const st = presenceState(other);
+    $("headName").textContent = other ? other.display_name : "Partner";
+    $("avatarLetter").textContent = (other && other.display_name ? other.display_name : "P").charAt(0).toUpperCase();
+    $("headDot").className = "dot" + (st.online ? " online" : "");
+    $("headStatus").textContent = st.label;
+
+    const key = JSON.stringify(messages);
+    if (key !== lastRenderKey) {
+      lastRenderKey = key;
+      renderMessages(messages || [], first);
+    }
+    // oporjoner na-dekha message seen mark koro
+    if ((messages || []).some(m => m.sender_id !== session.uid && !m.seen_at)) {
+      api("messages?sender_id=neq." + session.uid + "&seen_at=is.null", {
+        method: "PATCH",
+        body: JSON.stringify({ seen_at: new Date().toISOString() })
+      }).catch(() => {});
+    }
+  } catch (e) {
+    if (e.message === "SESSION_EXPIRED") { show("loginScreen"); return; }
+    $("headStatus").textContent = "Net problem… abar try hocche";
+  }
+}
+function renderMessages(messages, first) {
+  const box = $("messages");
+  const nearBottom = box.scrollHeight - box.scrollTop - box.clientHeight < 160;
+  if (!messages.length) {
+    box.innerHTML = '<div class="empty-note">Ekhono kono message nai.<br>Prothom message-ta pathao 💬</div>';
+    return;
+  }
+  let html = "", lastDay = "";
+  for (const m of messages) {
+    const d = new Date(m.created_at);
+    const day = dayLabel(d);
+    if (day !== lastDay) { html += '<div class="day-label">' + esc(day) + "</div>"; lastDay = day; }
+    const mine = m.sender_id === session.uid;
+    const ticks = mine ? ' <span class="ticks' + (m.seen_at ? " seen" : "") + '">' + (m.seen_at ? "✓✓" : "✓") + "</span>" : "";
+    html += '<div class="bubble ' + (mine ? "me" : "them") + '">' + esc(m.body) +
+      '<span class="meta">' + timeLabel(d) + ticks + "</span></div>";
+  }
+  box.innerHTML = html;
+  if (first || nearBottom) box.scrollTop = box.scrollHeight;
+}
+
+let sending = false;
+async function sendMessage() {
+  const input = $("msgInput");
+  const body = input.value.trim();
+  if (!body || sending) return;
+  sending = true;
+  try {
+    await api("messages", {
+      method: "POST",
+      body: JSON.stringify({ sender_id: session.uid, body })
+    });
+    input.value = ""; input.style.height = "auto";
+    setTyping(false);
+    await refreshChat(false);
+    $("messages").scrollTop = $("messages").scrollHeight;
+  } catch (e) {
+    if (e.message === "SESSION_EXPIRED") show("loginScreen");
+    else alert("Message jay ni. Net check kore abar pathao.");
+  } finally { sending = false; input.focus(); }
+}
+$("sendBtn").addEventListener("click", sendMessage);
+$("msgInput").addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+});
+
+/* Typing indicator */
+let typingTimer = null;
+function setTyping(on) {
+  if (iAmTyping === on) return;
+  iAmTyping = on;
+  heartbeat();
+}
+$("msgInput").addEventListener("input", e => {
+  e.target.style.height = "auto";
+  e.target.style.height = Math.min(e.target.scrollHeight, 110) + "px";
+  setTyping(e.target.value.trim().length > 0);
+  clearTimeout(typingTimer);
+  typingTimer = setTimeout(() => setTyping(false), 3000);
+});
+
+$("lockNowBtn").addEventListener("click", lockNow);
+$("logoutBtn").addEventListener("click", () => {
+  if (confirm("Logout korba? Abar email/password diye login korte hobe.")) {
+    saveSession(null);
+    show("loginScreen");
+  }
+});
+
+/* App background-e gele: heartbeat bondho (offline dekhabe),
+   1 minute-er beshi hole fire ashle abar PIN chaibe */
+let hiddenAt = 0;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") {
+    hiddenAt = Date.now();
+    if (iAmTyping) setTyping(false);
+  } else if (hiddenAt && Date.now() - hiddenAt > RELOCK_AFTER_MS && pinIsSet() && currentScreen === "chatScreen") {
+    lockNow();
+  } else if (currentScreen === "chatScreen") {
+    heartbeat(); refreshChat(false);
+  }
+});
+
+/* Start */
+if (!CONFIG_READY) { $("configWarn1").style.display = "block"; $("configWarn2").style.display = "block"; }
+show(pinIsSet() ? "pinLockScreen" : "pinSetScreen");
+</script>
+</body>
+</html>
